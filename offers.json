@@ -12,11 +12,11 @@
     {
      "store": "amazon",
      "asin": "8595086354",
-     "price_cents": 13029,
+     "price_cents": 16283,
      "list_price_cents": 24490,
      "lowest_90d_cents": 13029,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T14:41:19+00:00",
+     "checked_at": "2026-12-01T16:35:02+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -69,6 +69,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 13029
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 16283
       }
      ]
     },
@@ -214,11 +218,11 @@
     {
      "store": "amazon",
      "asin": "6555111623",
-     "price_cents": 3134,
+     "price_cents": 4314,
      "list_price_cents": 6490,
      "lowest_90d_cents": 3134,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T14:40:59+00:00",
+     "checked_at": "2026-12-01T16:33:58+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -271,6 +275,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3134
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 4314
       }
      ]
     },
@@ -416,11 +424,11 @@
     {
      "store": "amazon",
      "asin": "8501117846",
-     "price_cents": 3245,
+     "price_cents": 3493,
      "list_price_cents": 6490,
      "lowest_90d_cents": 3245,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T14:41:40+00:00",
+     "checked_at": "2026-12-01T16:35:23+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -473,6 +481,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3245
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 3493
       }
      ]
     },
@@ -646,11 +658,11 @@
     {
      "store": "amazon",
      "asin": "8551009834",
-     "price_cents": 4061,
+     "price_cents": 4978,
      "list_price_cents": 6990,
      "lowest_90d_cents": 4061,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T14:42:01+00:00",
+     "checked_at": "2026-12-01T16:35:43+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -703,6 +715,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 4061
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 4978
       }
      ]
     },
@@ -876,11 +892,11 @@
     {
      "store": "amazon",
      "asin": "6555111100",
-     "price_cents": 2786,
+     "price_cents": 3360,
      "list_price_cents": 5990,
      "lowest_90d_cents": 2786,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T14:42:44+00:00",
+     "checked_at": "2026-12-01T16:36:04+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -933,6 +949,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 2786
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 3360
       }
      ]
     },
@@ -1062,11 +1082,11 @@
     {
      "store": "amazon",
      "asin": "6555653302",
-     "price_cents": 3698,
+     "price_cents": 4179,
      "list_price_cents": 6490,
      "lowest_90d_cents": 3698,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T14:43:05+00:00",
+     "checked_at": "2026-12-01T16:36:43+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -1119,6 +1139,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3698
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 4179
       }
      ]
     },
@@ -1458,11 +1482,11 @@
     {
      "store": "amazon",
      "asin": "8532531520",
-     "price_cents": 4890,
+     "price_cents": 5723,
      "list_price_cents": 6990,
      "lowest_90d_cents": 4645,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T14:43:25+00:00",
+     "checked_at": "2026-12-01T16:37:03+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -1515,6 +1539,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 4890
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 5723
       }
      ]
     },
@@ -2534,11 +2562,11 @@
     {
      "store": "amazon",
      "asin": "8537818003",
-     "price_cents": 4661,
+     "price_cents": 5811,
      "list_price_cents": 7990,
      "lowest_90d_cents": 4661,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T14:53:00+00:00",
+     "checked_at": "2026-12-01T16:37:50+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -2591,6 +2619,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 4661
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 5811
       }
      ]
     },
@@ -3052,11 +3084,11 @@
     {
      "store": "amazon",
      "asin": "8539004119",
-     "price_cents": 4807,
+     "price_cents": 5120,
      "list_price_cents": 7990,
      "lowest_90d_cents": 4566,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T14:43:46+00:00",
+     "checked_at": "2026-12-01T16:38:29+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -3101,6 +3133,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 4807
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 5120
       }
      ]
     },
@@ -3206,11 +3242,11 @@
     {
      "store": "amazon",
      "asin": "8550807567",
-     "price_cents": 3675,
+     "price_cents": 4047,
      "list_price_cents": 6090,
      "lowest_90d_cents": 3401,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T14:44:26+00:00",
+     "checked_at": "2026-12-01T16:38:50+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -3263,6 +3299,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3675
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 4047
       }
      ]
     },
@@ -3432,11 +3472,11 @@
     {
      "store": "amazon",
      "asin": "8547000240",
-     "price_cents": 2722,
+     "price_cents": 4207,
      "list_price_cents": 6990,
      "lowest_90d_cents": 2575,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T14:44:49+00:00",
+     "checked_at": "2026-12-01T16:39:10+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -3489,6 +3529,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 2722
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 4207
       }
      ]
     },
@@ -3646,7 +3690,7 @@
      "list_price_cents": 6490,
      "lowest_90d_cents": 4004,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T14:45:13+00:00",
+     "checked_at": "2026-12-01T16:39:31+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -3698,6 +3742,10 @@
       },
       {
        "date": "2026-11-11",
+       "price_cents": 4004
+      },
+      {
+       "date": "2026-12-01",
        "price_cents": 4004
       }
      ]
@@ -3868,11 +3916,11 @@
     {
      "store": "amazon",
      "asin": "8543108683",
-     "price_cents": 2684,
+     "price_cents": 4207,
      "list_price_cents": 6490,
      "lowest_90d_cents": 2684,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T14:45:34+00:00",
+     "checked_at": "2026-12-01T16:40:10+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -3925,6 +3973,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 2684
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 4207
       }
      ]
     },
@@ -4094,11 +4146,11 @@
     {
      "store": "amazon",
      "asin": "8543105692",
-     "price_cents": 3595,
+     "price_cents": 3535,
      "list_price_cents": 5490,
-     "lowest_90d_cents": 3595,
+     "lowest_90d_cents": 3535,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T14:46:14+00:00",
+     "checked_at": "2026-12-01T16:40:31+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -4151,6 +4203,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3595
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 3535
       }
      ]
     },
@@ -4320,11 +4376,11 @@
     {
      "store": "amazon",
      "asin": "855100249X",
-     "price_cents": 3394,
+     "price_cents": 3290,
      "list_price_cents": 5990,
-     "lowest_90d_cents": 3383,
+     "lowest_90d_cents": 3290,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T14:46:34+00:00",
+     "checked_at": "2026-12-01T16:40:51+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -4377,6 +4433,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3394
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 3290
       }
      ]
     },
@@ -4482,11 +4542,11 @@
     {
      "store": "amazon",
      "asin": "853900383X",
-     "price_cents": 4717,
+     "price_cents": 5595,
      "list_price_cents": 8990,
      "lowest_90d_cents": 4717,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T14:46:55+00:00",
+     "checked_at": "2026-12-01T16:41:12+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -4527,6 +4587,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 4717
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 5595
       }
      ]
     },
@@ -4696,11 +4760,11 @@
     {
      "store": "amazon",
      "asin": "8551000020",
-     "price_cents": 3911,
+     "price_cents": 4753,
      "list_price_cents": 6990,
      "lowest_90d_cents": 3911,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T14:47:16+00:00",
+     "checked_at": "2026-12-01T16:41:50+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -4753,6 +4817,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3911
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 4753
       }
      ]
     },
@@ -4854,11 +4922,11 @@
     {
      "store": "amazon",
      "asin": "8573020806",
-     "price_cents": 4540,
+     "price_cents": 5310,
      "list_price_cents": 7990,
      "lowest_90d_cents": 4540,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T14:47:54+00:00",
+     "checked_at": "2026-12-01T16:42:11+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -4911,6 +4979,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 4540
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 5310
       }
      ]
     },
@@ -5048,11 +5120,11 @@
     {
      "store": "amazon",
      "asin": "8576849941",
-     "price_cents": 2389,
+     "price_cents": 1470,
      "list_price_cents": 5490,
-     "lowest_90d_cents": 2389,
+     "lowest_90d_cents": 1470,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T14:48:15+00:00",
+     "checked_at": "2026-12-01T16:42:32+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -5097,6 +5169,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 2389
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 1470
       }
      ]
     },
@@ -5186,11 +5262,11 @@
     {
      "store": "amazon",
      "asin": "8568014003",
-     "price_cents": 2376,
+     "price_cents": 2282,
      "list_price_cents": 4990,
-     "lowest_90d_cents": 2376,
+     "lowest_90d_cents": 2282,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T14:48:36+00:00",
+     "checked_at": "2026-12-01T16:42:52+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -5231,6 +5307,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 2376
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 2282
       }
      ]
     },
@@ -5506,11 +5586,11 @@
     {
      "store": "amazon",
      "asin": "8550802328",
-     "price_cents": 7452,
+     "price_cents": 7477,
      "list_price_cents": 10350,
      "lowest_90d_cents": 6633,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T14:49:40+00:00",
+     "checked_at": "2026-12-01T16:43:58+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -5563,6 +5643,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 7452
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 7477
       }
      ]
     },
@@ -5728,11 +5812,11 @@
     {
      "store": "amazon",
      "asin": "8550801488",
-     "price_cents": 4411,
+     "price_cents": 4300,
      "list_price_cents": 7990,
-     "lowest_90d_cents": 4411,
+     "lowest_90d_cents": 4300,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T14:50:01+00:00",
+     "checked_at": "2026-12-01T16:44:19+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -5785,6 +5869,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 4411
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 4300
       }
      ]
     },
@@ -5954,7 +6042,7 @@
      "list_price_cents": 3990,
      "lowest_90d_cents": 1510,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T14:50:22+00:00",
+     "checked_at": "2026-12-01T16:44:39+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -6006,6 +6094,10 @@
       },
       {
        "date": "2026-11-11",
+       "price_cents": 1510
+      },
+      {
+       "date": "2026-12-01",
        "price_cents": 1510
       }
      ]
@@ -6172,11 +6264,11 @@
     {
      "store": "amazon",
      "asin": "8595080801",
-     "price_cents": 4685,
+     "price_cents": 5975,
      "list_price_cents": 8990,
      "lowest_90d_cents": 4685,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T14:50:42+00:00",
+     "checked_at": "2026-12-01T16:45:18+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -6229,6 +6321,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 4685
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 5975
       }
      ]
     },
@@ -6394,11 +6490,11 @@
     {
      "store": "amazon",
      "asin": "8539006200",
-     "price_cents": 4568,
+     "price_cents": 5539,
      "list_price_cents": 8490,
      "lowest_90d_cents": 4568,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T14:51:21+00:00",
+     "checked_at": "2026-12-01T16:45:39+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -6451,6 +6547,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 4568
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 5539
       }
      ]
     },
@@ -6620,7 +6720,7 @@
      "list_price_cents": 4990,
      "lowest_90d_cents": 1890,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T14:51:42+00:00",
+     "checked_at": "2026-12-01T16:46:00+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -6672,6 +6772,10 @@
       },
       {
        "date": "2026-11-11",
+       "price_cents": 1890
+      },
+      {
+       "date": "2026-12-01",
        "price_cents": 1890
       }
      ]
@@ -6838,11 +6942,11 @@
     {
      "store": "amazon",
      "asin": "6555640782",
-     "price_cents": 4000,
+     "price_cents": 4073,
      "list_price_cents": 5990,
      "lowest_90d_cents": 4000,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T14:52:02+00:00",
+     "checked_at": "2026-12-01T16:46:20+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -6895,6 +6999,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 4000
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 4073
       }
      ]
     },
@@ -6996,11 +7104,11 @@
     {
      "store": "amazon",
      "asin": "6559791513",
-     "price_cents": 5645,
+     "price_cents": 6270,
      "list_price_cents": 8490,
      "lowest_90d_cents": 5645,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T14:52:23+00:00",
+     "checked_at": "2026-12-01T16:46:59+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -7053,6 +7161,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 5645
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 6270
       }
      ]
     },
@@ -7210,11 +7322,11 @@
     {
      "store": "amazon",
      "asin": "6558021870",
-     "price_cents": 6004,
+     "price_cents": 4150,
      "list_price_cents": 6990,
      "lowest_90d_cents": 3233,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T14:53:21+00:00",
+     "checked_at": "2026-12-01T16:47:20+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -7267,6 +7379,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 6004
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 4150
       }
      ]
     },
@@ -7432,11 +7548,11 @@
     {
      "store": "amazon",
      "asin": "6558021552",
-     "price_cents": 3338,
+     "price_cents": 4180,
      "list_price_cents": 6990,
      "lowest_90d_cents": 3338,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T14:53:42+00:00",
+     "checked_at": "2026-12-01T16:47:40+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -7489,6 +7605,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3338
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 4180
       }
      ]
     },
@@ -7654,11 +7774,11 @@
     {
      "store": "amazon",
      "asin": "8572839046",
-     "price_cents": 1919,
+     "price_cents": 1804,
      "list_price_cents": 2690,
-     "lowest_90d_cents": 1914,
+     "lowest_90d_cents": 1804,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T14:54:02+00:00",
+     "checked_at": "2026-12-01T16:48:01+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -7711,6 +7831,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 1919
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 1804
       }
      ]
     },
@@ -7876,11 +8000,11 @@
     {
      "store": "amazon",
      "asin": "8535932879",
-     "price_cents": 3382,
+     "price_cents": 2929,
      "list_price_cents": 5990,
-     "lowest_90d_cents": 3382,
+     "lowest_90d_cents": 2929,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T14:54:41+00:00",
+     "checked_at": "2026-12-01T16:48:40+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -7933,6 +8057,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3382
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 2929
       }
      ]
     },
@@ -8037,11 +8165,11 @@
     {
      "store": "amazon",
      "asin": "6586029724",
-     "price_cents": 6500,
-     "list_price_cents": 6500,
+     "price_cents": 6640,
+     "list_price_cents": 6640,
      "lowest_90d_cents": 6305,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T12:38:59+00:00",
+     "checked_at": "2026-12-01T16:49:01+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -8094,6 +8222,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 6500
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 6640
       }
      ]
     }
@@ -8110,11 +8242,11 @@
     {
      "store": "amazon",
      "asin": "8535932089",
-     "price_cents": 9158,
+     "price_cents": 8200,
      "list_price_cents": 11790,
-     "lowest_90d_cents": 8238,
+     "lowest_90d_cents": 8200,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T14:55:02+00:00",
+     "checked_at": "2026-12-01T16:49:21+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -8167,6 +8299,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 9158
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 8200
       }
      ]
     },
@@ -8332,11 +8468,11 @@
     {
      "store": "amazon",
      "asin": "8535933921",
-     "price_cents": 6062,
+     "price_cents": 6640,
      "list_price_cents": 9990,
      "lowest_90d_cents": 6062,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T14:55:22+00:00",
+     "checked_at": "2026-12-01T16:49:41+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -8389,6 +8525,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 6062
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 6640
       }
      ]
     },
@@ -8554,11 +8694,11 @@
     {
      "store": "amazon",
      "asin": "8525057517",
-     "price_cents": 5955,
+     "price_cents": 6538,
      "list_price_cents": 9490,
      "lowest_90d_cents": 5955,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T14:55:43+00:00",
+     "checked_at": "2026-12-01T16:50:21+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -8611,6 +8751,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 5955
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 6538
       }
      ]
     },
@@ -8768,11 +8912,11 @@
     {
      "store": "amazon",
      "asin": "6580634014",
-     "price_cents": 5755,
+     "price_cents": 6460,
      "list_price_cents": 9490,
      "lowest_90d_cents": 5152,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T14:58:30+00:00",
+     "checked_at": "2026-12-01T16:50:42+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -8825,6 +8969,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 5755
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 6460
       }
      ]
     },
@@ -8962,11 +9110,11 @@
     {
      "store": "amazon",
      "asin": "8501044458",
-     "price_cents": 2442,
+     "price_cents": 2480,
      "list_price_cents": 4990,
      "lowest_90d_cents": 2442,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T14:58:50+00:00",
+     "checked_at": "2026-12-01T16:51:02+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -9019,6 +9167,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 2442
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 2480
       }
      ]
     },
@@ -9334,11 +9486,11 @@
     {
      "store": "amazon",
      "asin": "6555603321",
-     "price_cents": 9433,
+     "price_cents": 8392,
      "list_price_cents": 13990,
-     "lowest_90d_cents": 8721,
+     "lowest_90d_cents": 8392,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T14:58:10+00:00",
+     "checked_at": "2026-12-01T16:52:12+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -9379,6 +9531,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 9433
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 8392
       }
      ]
     },
@@ -9548,11 +9704,11 @@
     {
      "store": "amazon",
      "asin": "8580576466",
-     "price_cents": 4645,
+     "price_cents": 4712,
      "list_price_cents": 6990,
      "lowest_90d_cents": 4207,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T14:59:55+00:00",
+     "checked_at": "2026-12-01T16:52:33+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -9605,6 +9761,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 4645
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 4712
       }
      ]
     },
@@ -9774,11 +9934,11 @@
     {
      "store": "amazon",
      "asin": "8501110019",
-     "price_cents": 4844,
+     "price_cents": 5780,
      "list_price_cents": 9990,
      "lowest_90d_cents": 4844,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:00:16+00:00",
+     "checked_at": "2026-12-01T16:52:54+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -9831,6 +9991,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 4844
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 5780
       }
      ]
     },
@@ -9916,7 +10080,7 @@
      "list_price_cents": 5990,
      "lowest_90d_cents": 2460,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:00:36+00:00",
+     "checked_at": "2026-12-01T16:53:15+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -9968,6 +10132,10 @@
       },
       {
        "date": "2026-11-11",
+       "price_cents": 2460
+      },
+      {
+       "date": "2026-12-01",
        "price_cents": 2460
       }
      ]
@@ -10138,7 +10306,7 @@
      "list_price_cents": 6490,
      "lowest_90d_cents": 2460,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:01:16+00:00",
+     "checked_at": "2026-12-01T16:53:54+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -10190,6 +10358,10 @@
       },
       {
        "date": "2026-11-11",
+       "price_cents": 2460
+      },
+      {
+       "date": "2026-12-01",
        "price_cents": 2460
       }
      ]
@@ -10360,11 +10532,11 @@
     {
      "store": "amazon",
      "asin": "8501117684",
-     "price_cents": 2989,
+     "price_cents": 3451,
      "list_price_cents": 6490,
      "lowest_90d_cents": 2989,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:01:36+00:00",
+     "checked_at": "2026-12-01T16:54:15+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -10417,6 +10589,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 2989
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 3451
       }
      ]
     },
@@ -10586,11 +10762,11 @@
     {
      "store": "amazon",
      "asin": "8584391509",
-     "price_cents": 3284,
+     "price_cents": 4645,
      "list_price_cents": 6990,
      "lowest_90d_cents": 2987,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:01:57+00:00",
+     "checked_at": "2026-12-01T16:54:36+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -10643,6 +10819,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3284
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 4645
       }
      ]
     },
@@ -10812,11 +10992,11 @@
     {
      "store": "amazon",
      "asin": "8555340942",
-     "price_cents": 5061,
+     "price_cents": 4567,
      "list_price_cents": 7490,
-     "lowest_90d_cents": 5061,
+     "lowest_90d_cents": 4567,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:02:18+00:00",
+     "checked_at": "2026-12-01T16:54:57+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -10869,6 +11049,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 5061
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 4567
       }
      ]
     },
@@ -11042,7 +11226,7 @@
      "list_price_cents": 6990,
      "lowest_90d_cents": 4645,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:02:57+00:00",
+     "checked_at": "2026-12-01T16:55:36+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -11094,6 +11278,10 @@
       },
       {
        "date": "2026-11-11",
+       "price_cents": 4645
+      },
+      {
+       "date": "2026-12-01",
        "price_cents": 4645
       }
      ]
@@ -11264,11 +11452,11 @@
     {
      "store": "amazon",
      "asin": "8503013738",
-     "price_cents": 4347,
+     "price_cents": 3180,
      "list_price_cents": 6490,
-     "lowest_90d_cents": 3912,
+     "lowest_90d_cents": 3180,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:03:17+00:00",
+     "checked_at": "2026-12-01T16:55:57+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -11321,6 +11509,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 4347
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 3180
       }
      ]
     },
@@ -11458,11 +11650,11 @@
     {
      "store": "amazon",
      "asin": "8580573297",
-     "price_cents": 3840,
+     "price_cents": 5310,
      "list_price_cents": 7990,
      "lowest_90d_cents": 3840,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:03:38+00:00",
+     "checked_at": "2026-12-01T16:56:18+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -11515,6 +11707,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3840
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 5310
       }
      ]
     },
@@ -11652,11 +11848,11 @@
     {
      "store": "amazon",
      "asin": "6555655259",
-     "price_cents": 3834,
+     "price_cents": 4626,
      "list_price_cents": 6490,
      "lowest_90d_cents": 3834,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:03:59+00:00",
+     "checked_at": "2026-12-01T16:56:38+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -11709,6 +11905,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3834
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 4626
       }
      ]
     },
@@ -11878,11 +12078,11 @@
     {
      "store": "amazon",
      "asin": "858057045X",
-     "price_cents": 4413,
+     "price_cents": 5014,
      "list_price_cents": 7990,
      "lowest_90d_cents": 4413,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:04:37+00:00",
+     "checked_at": "2026-12-01T16:57:18+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -11935,6 +12135,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 4413
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 5014
       }
      ]
     },
@@ -12104,11 +12308,11 @@
     {
      "store": "amazon",
      "asin": "8595084742",
-     "price_cents": 3899,
+     "price_cents": 4976,
      "list_price_cents": 7490,
      "lowest_90d_cents": 3899,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:04:57+00:00",
+     "checked_at": "2026-12-01T16:57:38+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -12161,6 +12365,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3899
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 4976
       }
      ]
     },
@@ -12330,11 +12538,11 @@
     {
      "store": "amazon",
      "asin": "8532511015",
-     "price_cents": 2991,
+     "price_cents": 3648,
      "list_price_cents": 5490,
      "lowest_90d_cents": 2991,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:05:18+00:00",
+     "checked_at": "2026-12-01T16:57:59+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -12387,6 +12595,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 2991
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 3648
       }
      ]
     },
@@ -12552,11 +12764,11 @@
     {
      "store": "amazon",
      "asin": "857657313X",
-     "price_cents": 6366,
+     "price_cents": 6748,
      "list_price_cents": 10990,
      "lowest_90d_cents": 6366,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:05:39+00:00",
+     "checked_at": "2026-12-01T16:58:20+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -12609,6 +12821,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 6366
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 6748
       }
      ]
     },
@@ -12714,11 +12930,11 @@
     {
      "store": "amazon",
      "asin": "8542225856",
-     "price_cents": 6612,
+     "price_cents": 7233,
      "list_price_cents": 10990,
      "lowest_90d_cents": 6612,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:06:18+00:00",
+     "checked_at": "2026-12-01T16:59:01+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -12771,6 +12987,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 6612
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 7233
       }
      ]
     },
@@ -12876,11 +13096,11 @@
     {
      "store": "amazon",
      "asin": "6559815366",
-     "price_cents": 13545,
+     "price_cents": 19275,
      "list_price_cents": 28990,
      "lowest_90d_cents": 13545,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T12:49:30+00:00",
+     "checked_at": "2026-12-01T16:59:21+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -12933,6 +13153,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 13545
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 19275
       }
      ]
     },
@@ -13102,11 +13326,11 @@
     {
      "store": "amazon",
      "asin": "8599296493",
-     "price_cents": 5641,
+     "price_cents": 5119,
      "list_price_cents": 8990,
-     "lowest_90d_cents": 5641,
+     "lowest_90d_cents": 5119,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:07:05+00:00",
+     "checked_at": "2026-12-01T16:59:42+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -13159,6 +13383,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 5641
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 5119
       }
      ]
     },
@@ -13328,11 +13556,11 @@
     {
      "store": "amazon",
      "asin": "8556510787",
-     "price_cents": 6988,
+     "price_cents": 7508,
      "list_price_cents": 11990,
      "lowest_90d_cents": 6752,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:07:26+00:00",
+     "checked_at": "2026-12-01T17:00:03+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -13385,6 +13613,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 6988
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 7508
       }
      ]
     },
@@ -13554,11 +13786,11 @@
     {
      "store": "amazon",
      "asin": "6555606533",
-     "price_cents": 4089,
+     "price_cents": 4978,
      "list_price_cents": 6990,
      "lowest_90d_cents": 4041,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:08:06+00:00",
+     "checked_at": "2026-12-01T17:00:44+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -13611,6 +13843,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 4089
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 4978
       }
      ]
     },
@@ -13716,11 +13952,11 @@
     {
      "store": "amazon",
      "asin": "6555118075",
-     "price_cents": 11708,
+     "price_cents": 12369,
      "list_price_cents": 19990,
      "lowest_90d_cents": 11708,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:08:26+00:00",
+     "checked_at": "2026-12-01T17:01:05+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -13773,6 +14009,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 11708
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 12369
       }
      ]
     },
@@ -13942,11 +14182,11 @@
     {
      "store": "amazon",
      "asin": "8576574837",
-     "price_cents": 4695,
+     "price_cents": 4503,
      "list_price_cents": 7990,
-     "lowest_90d_cents": 4695,
+     "lowest_90d_cents": 4503,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:08:47+00:00",
+     "checked_at": "2026-12-01T17:01:25+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -13999,6 +14239,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 4695
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 4503
       }
      ]
     },
@@ -14168,11 +14412,11 @@
     {
      "store": "amazon",
      "asin": "8501116432",
-     "price_cents": 3245,
+     "price_cents": 3472,
      "list_price_cents": 6490,
      "lowest_90d_cents": 3245,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:09:08+00:00",
+     "checked_at": "2026-12-01T17:01:46+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -14221,6 +14465,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3245
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 3472
       }
      ]
     },
@@ -14386,11 +14634,11 @@
     {
      "store": "amazon",
      "asin": "6555655062",
-     "price_cents": 3695,
+     "price_cents": 3759,
      "list_price_cents": 5990,
      "lowest_90d_cents": 3200,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:09:46+00:00",
+     "checked_at": "2026-12-01T17:02:26+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -14439,6 +14687,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3695
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 3759
       }
      ]
     },
@@ -14520,11 +14772,11 @@
     {
      "store": "amazon",
      "asin": "6555655941",
-     "price_cents": 3696,
+     "price_cents": 3859,
      "list_price_cents": 5990,
      "lowest_90d_cents": 3675,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:10:07+00:00",
+     "checked_at": "2026-12-01T17:02:46+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -14577,6 +14829,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3696
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 3859
       }
      ]
     },
@@ -14746,11 +15002,11 @@
     {
      "store": "amazon",
      "asin": "8580572908",
-     "price_cents": 6682,
+     "price_cents": 5717,
      "list_price_cents": 7990,
      "lowest_90d_cents": 3951,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:10:28+00:00",
+     "checked_at": "2026-12-01T17:03:07+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -14803,6 +15059,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 6682
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 5717
       }
      ]
     },
@@ -14972,11 +15232,11 @@
     {
      "store": "amazon",
      "asin": "8525057010",
-     "price_cents": 3799,
+     "price_cents": 5310,
      "list_price_cents": 6990,
      "lowest_90d_cents": 3799,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:10:48+00:00",
+     "checked_at": "2026-12-01T17:03:28+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -15029,6 +15289,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3799
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 5310
       }
      ]
     },
@@ -15190,11 +15454,11 @@
     {
      "store": "amazon",
      "asin": "8595086788",
-     "price_cents": 3246,
+     "price_cents": 4314,
      "list_price_cents": 6490,
      "lowest_90d_cents": 3246,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:11:27+00:00",
+     "checked_at": "2026-12-01T17:04:07+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -15247,6 +15511,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3246
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 4314
       }
      ]
     },
@@ -15416,11 +15684,11 @@
     {
      "store": "amazon",
      "asin": "6555658118",
-     "price_cents": 4929,
+     "price_cents": 4700,
      "list_price_cents": 7990,
      "lowest_90d_cents": 4265,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:11:47+00:00",
+     "checked_at": "2026-12-01T17:04:28+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -15473,6 +15741,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 4929
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 4700
       }
      ]
     },
@@ -15618,11 +15890,11 @@
     {
      "store": "amazon",
      "asin": "853592616X",
-     "price_cents": 7687,
+     "price_cents": 7972,
      "list_price_cents": 10490,
      "lowest_90d_cents": 6803,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:12:08+00:00",
+     "checked_at": "2026-12-01T17:04:48+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -15675,6 +15947,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 7687
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 7972
       }
      ]
     },
@@ -15760,11 +16036,11 @@
     {
      "store": "amazon",
      "asin": "850111362X",
-     "price_cents": 5310,
+     "price_cents": 5614,
      "list_price_cents": 7990,
      "lowest_90d_cents": 5060,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:12:29+00:00",
+     "checked_at": "2026-12-01T17:05:09+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -15817,6 +16093,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 5310
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 5614
       }
      ]
     },
@@ -15986,11 +16266,11 @@
     {
      "store": "amazon",
      "asin": "8535928359",
-     "price_cents": 3809,
+     "price_cents": 4265,
      "list_price_cents": 7490,
      "lowest_90d_cents": 3809,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:13:08+00:00",
+     "checked_at": "2026-12-01T17:05:49+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -16043,6 +16323,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3809
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 4265
       }
      ]
     },
@@ -16212,11 +16496,11 @@
     {
      "store": "amazon",
      "asin": "6555522267",
-     "price_cents": 2390,
+     "price_cents": 1745,
      "list_price_cents": 3490,
      "lowest_90d_cents": 1498,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:13:28+00:00",
+     "checked_at": "2026-12-01T17:06:10+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -16269,6 +16553,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 2390
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 1745
       }
      ]
     },
@@ -16366,11 +16654,11 @@
     {
      "store": "amazon",
      "asin": "8535909559",
-     "price_cents": 2365,
+     "price_cents": 2814,
      "list_price_cents": 4990,
      "lowest_90d_cents": 2365,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:13:49+00:00",
+     "checked_at": "2026-12-01T17:06:30+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -16423,6 +16711,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 2365
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 2814
       }
      ]
     },
@@ -16592,7 +16884,7 @@
      "list_price_cents": 2190,
      "lowest_90d_cents": 826,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:14:10+00:00",
+     "checked_at": "2026-12-01T17:06:51+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -16644,6 +16936,10 @@
       },
       {
        "date": "2026-11-11",
+       "price_cents": 826
+      },
+      {
+       "date": "2026-12-01",
        "price_cents": 826
       }
      ]
@@ -16810,11 +17106,11 @@
     {
      "store": "amazon",
      "asin": "6558380544",
-     "price_cents": 2989,
+     "price_cents": 4297,
      "list_price_cents": 6490,
      "lowest_90d_cents": 2989,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:14:49+00:00",
+     "checked_at": "2026-12-01T17:07:30+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -16867,6 +17163,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 2989
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 4297
       }
      ]
     },
@@ -16936,11 +17236,11 @@
     {
      "store": "amazon",
      "asin": "8535930310",
-     "price_cents": 6852,
-     "list_price_cents": 6852,
+     "price_cents": 5825,
+     "list_price_cents": 9490,
      "lowest_90d_cents": 3600,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-07T18:21:16+00:00",
+     "checked_at": "2026-12-01T17:07:51+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -16989,6 +17289,10 @@
       {
        "date": "2026-11-07",
        "price_cents": 6308
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 5825
       }
      ]
     },
@@ -17154,11 +17458,11 @@
     {
      "store": "amazon",
      "asin": "8501012076",
-     "price_cents": 3516,
+     "price_cents": 3990,
      "list_price_cents": 7990,
      "lowest_90d_cents": 3516,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:15:09+00:00",
+     "checked_at": "2026-12-01T17:08:12+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -17211,6 +17515,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3516
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 3990
       }
      ]
     },
@@ -17376,11 +17684,11 @@
     {
      "store": "amazon",
      "asin": "6580309318",
-     "price_cents": 5475,
+     "price_cents": 5320,
      "list_price_cents": 8990,
      "lowest_90d_cents": 4465,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:15:30+00:00",
+     "checked_at": "2026-12-01T17:08:32+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -17433,6 +17741,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 4844
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 5320
       }
      ]
     },
@@ -17530,11 +17842,11 @@
     {
      "store": "amazon",
      "asin": "6555871784",
-     "price_cents": 2990,
+     "price_cents": 3770,
      "list_price_cents": 6990,
      "lowest_90d_cents": 2990,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:15:51+00:00",
+     "checked_at": "2026-12-01T17:09:12+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -17587,6 +17899,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 2990
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 3770
       }
      ]
     },
@@ -17748,7 +18064,7 @@
      "list_price_cents": 2490,
      "lowest_90d_cents": 1182,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:16:30+00:00",
+     "checked_at": "2026-12-01T17:09:32+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -17800,6 +18116,10 @@
       },
       {
        "date": "2026-11-11",
+       "price_cents": 1500
+      },
+      {
+       "date": "2026-12-01",
        "price_cents": 1500
       }
      ]
@@ -17906,11 +18226,11 @@
     {
      "store": "amazon",
      "asin": "8582850018",
-     "price_cents": 3438,
+     "price_cents": 2890,
      "list_price_cents": 6990,
-     "lowest_90d_cents": 3438,
+     "lowest_90d_cents": 2890,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:16:50+00:00",
+     "checked_at": "2026-12-01T17:09:53+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -17963,6 +18283,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3438
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 2890
       }
      ]
     },
@@ -18128,11 +18452,11 @@
     {
      "store": "amazon",
      "asin": "8535914064",
-     "price_cents": 3716,
+     "price_cents": 4645,
      "list_price_cents": 6990,
      "lowest_90d_cents": 3716,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:17:11+00:00",
+     "checked_at": "2026-12-01T17:10:13+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -18185,6 +18509,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3716
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 4645
       }
      ]
     },
@@ -18278,11 +18606,11 @@
     {
      "store": "amazon",
      "asin": "8501114782",
-     "price_cents": 2479,
+     "price_cents": 3648,
      "list_price_cents": 5490,
      "lowest_90d_cents": 2479,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:17:32+00:00",
+     "checked_at": "2026-12-01T17:10:55+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -18335,6 +18663,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 2479
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 3648
       }
      ]
     },
@@ -18432,11 +18764,11 @@
     {
      "store": "amazon",
      "asin": "8584390677",
-     "price_cents": 3719,
+     "price_cents": 4645,
      "list_price_cents": 6990,
      "lowest_90d_cents": 3719,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:18:11+00:00",
+     "checked_at": "2026-12-01T17:11:15+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -18489,6 +18821,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3719
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 4645
       }
      ]
     },
@@ -18634,11 +18970,11 @@
     {
      "store": "amazon",
      "asin": "8535906282",
-     "price_cents": 6295,
+     "price_cents": 6460,
      "list_price_cents": 10490,
      "lowest_90d_cents": 6295,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:18:32+00:00",
+     "checked_at": "2026-12-01T17:11:35+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -18691,6 +19027,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 6295
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 6460
       }
      ]
     },
@@ -18856,11 +19196,11 @@
     {
      "store": "amazon",
      "asin": "8573516976",
-     "price_cents": 3700,
+     "price_cents": 3352,
      "list_price_cents": 4190,
      "lowest_90d_cents": 2891,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:18:53+00:00",
+     "checked_at": "2026-12-01T17:11:56+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -18913,6 +19253,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3700
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 3352
       }
      ]
     },
@@ -19010,11 +19354,11 @@
     {
      "store": "amazon",
      "asin": "8535911626",
-     "price_cents": 6257,
+     "price_cents": 7305,
      "list_price_cents": 10990,
      "lowest_90d_cents": 6257,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:19:13+00:00",
+     "checked_at": "2026-12-01T17:12:35+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -19067,6 +19411,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 6257
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 7305
       }
      ]
     },
@@ -19232,11 +19580,11 @@
     {
      "store": "amazon",
      "asin": "6555127333",
-     "price_cents": 3344,
+     "price_cents": 3275,
      "list_price_cents": 4690,
-     "lowest_90d_cents": 3344,
+     "lowest_90d_cents": 3275,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:19:51+00:00",
+     "checked_at": "2026-12-01T17:12:54+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -19289,6 +19637,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3344
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 3275
       }
      ]
     },
@@ -19450,11 +19802,11 @@
     {
      "store": "amazon",
      "asin": "856240988X",
-     "price_cents": 1900,
+     "price_cents": 1771,
      "list_price_cents": 2990,
      "lowest_90d_cents": 1398,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:20:12+00:00",
+     "checked_at": "2026-12-01T17:13:15+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -19507,6 +19859,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 1900
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 1771
       }
      ]
     },
@@ -19672,11 +20028,11 @@
     {
      "store": "amazon",
      "asin": "8568014542",
-     "price_cents": 3033,
+     "price_cents": 3366,
      "list_price_cents": 5190,
      "lowest_90d_cents": 3033,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:20:32+00:00",
+     "checked_at": "2026-12-01T17:13:36+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -19729,6 +20085,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3033
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 3366
       }
      ]
     },
@@ -19894,11 +20254,11 @@
     {
      "store": "amazon",
      "asin": "8542602412",
-     "price_cents": 4105,
+     "price_cents": 3860,
      "list_price_cents": 4390,
      "lowest_90d_cents": 2965,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T13:04:59+00:00",
+     "checked_at": "2026-12-01T17:14:14+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -19951,6 +20311,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 4105
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 3860
       }
      ]
     },
@@ -20048,7 +20412,7 @@
      "list_price_cents": 2490,
      "lowest_90d_cents": 1022,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:20:53+00:00",
+     "checked_at": "2026-12-01T17:14:35+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -20100,6 +20464,10 @@
       },
       {
        "date": "2026-11-11",
+       "price_cents": 1718
+      },
+      {
+       "date": "2026-12-01",
        "price_cents": 1718
       }
      ]
@@ -20266,11 +20634,11 @@
     {
      "store": "amazon",
      "asin": "6559211045",
-     "price_cents": 4407,
+     "price_cents": 4978,
      "list_price_cents": 7490,
      "lowest_90d_cents": 4407,
      "history_since": "2026-10-20",
-     "checked_at": "2026-11-11T15:21:32+00:00",
+     "checked_at": "2026-12-01T17:14:56+00:00",
      "price_points": [
       {
        "date": "2026-10-20",
@@ -20323,6 +20691,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 4407
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 4978
       }
      ]
     },
@@ -20602,11 +20974,11 @@
     {
      "store": "amazon",
      "asin": "6550974283",
-     "price_cents": 1498,
+     "price_cents": 2098,
      "list_price_cents": 3490,
      "lowest_90d_cents": 1498,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:22:13+00:00",
+     "checked_at": "2026-12-01T17:16:04+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -20627,6 +20999,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 1498
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 2098
       }
      ]
     },
@@ -20724,7 +21100,7 @@
      "list_price_cents": 1990,
      "lowest_90d_cents": 1320,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:22:34+00:00",
+     "checked_at": "2026-12-01T17:16:24+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -20744,6 +21120,10 @@
       },
       {
        "date": "2026-11-11",
+       "price_cents": 1320
+      },
+      {
+       "date": "2026-12-01",
        "price_cents": 1320
       }
      ]
@@ -20838,11 +21218,11 @@
     {
      "store": "amazon",
      "asin": "8535945857",
-     "price_cents": 5318,
+     "price_cents": 5975,
      "list_price_cents": 8990,
      "lowest_90d_cents": 5318,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:23:13+00:00",
+     "checked_at": "2026-12-01T17:16:45+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -20863,6 +21243,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 5318
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 5975
       }
      ]
     },
@@ -20960,11 +21344,11 @@
     {
      "store": "amazon",
      "asin": "6559212920",
-     "price_cents": 6358,
+     "price_cents": 6770,
      "list_price_cents": 9990,
      "lowest_90d_cents": 6358,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-07T21:21:41+00:00",
+     "checked_at": "2026-12-01T17:17:05+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -20981,6 +21365,10 @@
       {
        "date": "2026-11-07",
        "price_cents": 6358
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 6770
       }
      ]
     },
@@ -21050,11 +21438,11 @@
     {
      "store": "amazon",
      "asin": "6555520809",
-     "price_cents": 1265,
+     "price_cents": 1805,
      "list_price_cents": 2990,
      "lowest_90d_cents": 1265,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:24:00+00:00",
+     "checked_at": "2026-12-01T17:17:45+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -21075,6 +21463,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 1265
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 1805
       }
      ]
     },
@@ -21172,11 +21564,11 @@
     {
      "store": "amazon",
      "asin": "850130395X",
-     "price_cents": 20029,
+     "price_cents": 28585,
      "list_price_cents": 42990,
      "lowest_90d_cents": 20029,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:24:21+00:00",
+     "checked_at": "2026-12-01T17:18:06+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -21197,6 +21589,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 20029
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 28585
       }
      ]
     },
@@ -21293,11 +21689,11 @@
     {
      "store": "amazon",
      "asin": "6555320354",
-     "price_cents": 2721,
+     "price_cents": 2758,
      "list_price_cents": 4490,
      "lowest_90d_cents": 2721,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:24:59+00:00",
+     "checked_at": "2026-12-01T17:18:27+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -21318,6 +21714,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 2721
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 2758
       }
      ]
     }
@@ -21334,11 +21734,11 @@
     {
      "store": "amazon",
      "asin": "8535923691",
-     "price_cents": 3769,
+     "price_cents": 4609,
      "list_price_cents": 7490,
      "lowest_90d_cents": 3769,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:25:20+00:00",
+     "checked_at": "2026-12-01T17:18:47+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -21359,6 +21759,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3769
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 4609
       }
      ]
     },
@@ -21456,11 +21860,11 @@
     {
      "store": "amazon",
      "asin": "8501923281",
-     "price_cents": 2995,
+     "price_cents": 3168,
      "list_price_cents": 5990,
      "lowest_90d_cents": 2995,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:25:41+00:00",
+     "checked_at": "2026-12-01T17:19:33+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -21481,6 +21885,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 2995
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 3168
       }
      ]
     },
@@ -21577,11 +21985,11 @@
     {
      "store": "amazon",
      "asin": "857860184X",
-     "price_cents": 3192,
+     "price_cents": 3719,
      "list_price_cents": 6990,
      "lowest_90d_cents": 3192,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:26:02+00:00",
+     "checked_at": "2026-12-01T17:19:53+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -21602,6 +22010,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3192
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 3719
       }
      ]
     }
@@ -21618,11 +22030,11 @@
     {
      "store": "amazon",
      "asin": "8501926949",
-     "price_cents": 4329,
+     "price_cents": 4190,
      "list_price_cents": 6990,
-     "lowest_90d_cents": 4329,
+     "lowest_90d_cents": 4190,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:26:46+00:00",
+     "checked_at": "2026-12-01T17:20:14+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -21643,6 +22055,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 4329
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 4190
       }
      ]
     },
@@ -21748,7 +22164,7 @@
      "list_price_cents": 3500,
      "lowest_90d_cents": 2365,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:27:06+00:00",
+     "checked_at": "2026-12-01T17:20:35+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -21768,6 +22184,10 @@
       },
       {
        "date": "2026-11-11",
+       "price_cents": 2365
+      },
+      {
+       "date": "2026-12-01",
        "price_cents": 2365
       }
      ]
@@ -21870,11 +22290,11 @@
     {
      "store": "amazon",
      "asin": "850111555X",
-     "price_cents": 2984,
+     "price_cents": 4314,
      "list_price_cents": 6490,
      "lowest_90d_cents": 2984,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:27:27+00:00",
+     "checked_at": "2026-12-01T17:21:16+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -21895,6 +22315,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 2984
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 4314
       }
      ]
     },
@@ -21964,15 +22388,19 @@
     {
      "store": "amazon",
      "asin": "8525420697",
-     "price_cents": 5869,
+     "price_cents": 6250,
      "list_price_cents": 7990,
      "lowest_90d_cents": 5869,
      "history_since": "2026-11-07",
-     "checked_at": "2026-11-07T21:26:09+00:00",
+     "checked_at": "2026-12-01T17:21:37+00:00",
      "price_points": [
       {
        "date": "2026-11-07",
        "price_cents": 5869
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 6250
       }
      ]
     },
@@ -22074,11 +22502,11 @@
     {
      "store": "amazon",
      "asin": "6555607289",
-     "price_cents": 3630,
+     "price_cents": 4978,
      "list_price_cents": 6990,
      "lowest_90d_cents": 3630,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:28:33+00:00",
+     "checked_at": "2026-12-01T17:21:57+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -22099,6 +22527,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3630
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 4978
       }
      ]
     },
@@ -22200,11 +22632,11 @@
     {
      "store": "amazon",
      "asin": "8551018515",
-     "price_cents": 4197,
+     "price_cents": 5001,
      "list_price_cents": 6990,
      "lowest_90d_cents": 4197,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:28:54+00:00",
+     "checked_at": "2026-12-01T17:22:18+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -22225,6 +22657,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 4197
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 5001
       }
      ]
     },
@@ -22326,11 +22762,11 @@
     {
      "store": "amazon",
      "asin": "854224365X",
-     "price_cents": 5586,
+     "price_cents": 7230,
      "list_price_cents": 8990,
      "lowest_90d_cents": 5586,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:29:14+00:00",
+     "checked_at": "2026-12-01T17:22:57+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -22351,6 +22787,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 5586
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 7230
       }
      ]
     },
@@ -22452,11 +22892,11 @@
     {
      "store": "amazon",
      "asin": "858235889X",
-     "price_cents": 5948,
+     "price_cents": 7676,
      "list_price_cents": 8980,
      "lowest_90d_cents": 5948,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:29:35+00:00",
+     "checked_at": "2026-12-01T17:23:18+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -22477,6 +22917,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 5948
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 7676
       }
      ]
     },
@@ -22578,11 +23022,11 @@
     {
      "store": "amazon",
      "asin": "8551016423",
-     "price_cents": 4061,
+     "price_cents": 4729,
      "list_price_cents": 6990,
      "lowest_90d_cents": 4061,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:30:15+00:00",
+     "checked_at": "2026-12-01T17:23:38+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -22603,6 +23047,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 4061
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 4729
       }
      ]
     },
@@ -22704,11 +23152,11 @@
     {
      "store": "amazon",
      "asin": "6559215709",
-     "price_cents": 3981,
+     "price_cents": 4773,
      "list_price_cents": 7490,
      "lowest_90d_cents": 3981,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:30:36+00:00",
+     "checked_at": "2026-12-01T17:24:02+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -22729,6 +23177,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3981
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 4773
       }
      ]
     },
@@ -22830,11 +23282,11 @@
     {
      "store": "amazon",
      "asin": "6555656204",
-     "price_cents": 4421,
+     "price_cents": 5690,
      "list_price_cents": 7990,
      "lowest_90d_cents": 4421,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:30:57+00:00",
+     "checked_at": "2026-12-01T17:24:41+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -22855,6 +23307,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 4421
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 5690
       }
      ]
     },
@@ -22956,11 +23412,11 @@
     {
      "store": "amazon",
      "asin": "6555658479",
-     "price_cents": 4929,
+     "price_cents": 5130,
      "list_price_cents": 7990,
      "lowest_90d_cents": 4929,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:31:17+00:00",
+     "checked_at": "2026-12-01T17:25:02+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -22981,6 +23437,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 4929
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 5130
       }
      ]
     },
@@ -23066,11 +23526,11 @@
     {
      "store": "amazon",
      "asin": "8532606261",
-     "price_cents": 5098,
+     "price_cents": 5909,
      "list_price_cents": 8890,
      "lowest_90d_cents": 5098,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:31:56+00:00",
+     "checked_at": "2026-12-01T17:25:22+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -23091,6 +23551,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 5098
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 5909
       }
      ]
     },
@@ -23192,11 +23656,11 @@
     {
      "store": "amazon",
      "asin": "655226190X",
-     "price_cents": 4362,
+     "price_cents": 5103,
      "list_price_cents": 6990,
      "lowest_90d_cents": 4362,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:32:17+00:00",
+     "checked_at": "2026-12-01T17:25:43+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -23217,6 +23681,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 4362
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 5103
       }
      ]
     },
@@ -23302,11 +23770,11 @@
     {
      "store": "amazon",
      "asin": "8526022253",
-     "price_cents": 4061,
+     "price_cents": 6429,
      "list_price_cents": 10900,
      "lowest_90d_cents": 4061,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:32:38+00:00",
+     "checked_at": "2026-12-01T17:26:22+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -23327,6 +23795,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 4061
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 6429
       }
      ]
     },
@@ -23428,11 +23900,11 @@
     {
      "store": "amazon",
      "asin": "8535946055",
-     "price_cents": 11932,
+     "price_cents": 13955,
      "list_price_cents": 20990,
      "lowest_90d_cents": 11932,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:32:58+00:00",
+     "checked_at": "2026-12-01T17:26:43+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -23453,6 +23925,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 11932
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 13955
       }
      ]
     },
@@ -23554,11 +24030,11 @@
     {
      "store": "amazon",
      "asin": "8508171277",
-     "price_cents": 6188,
+     "price_cents": 7447,
      "list_price_cents": 11100,
      "lowest_90d_cents": 6188,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:33:38+00:00",
+     "checked_at": "2026-12-01T17:27:03+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -23579,6 +24055,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 6188
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 7447
       }
      ]
     },
@@ -23680,11 +24160,11 @@
     {
      "store": "amazon",
      "asin": "6555325208",
-     "price_cents": 3978,
+     "price_cents": 5643,
      "list_price_cents": 8490,
      "lowest_90d_cents": 3978,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:33:59+00:00",
+     "checked_at": "2026-12-01T17:27:24+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -23705,6 +24185,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3978
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 5643
       }
      ]
     },
@@ -23806,11 +24290,11 @@
     {
      "store": "amazon",
      "asin": "6555986042",
-     "price_cents": 5809,
+     "price_cents": 6308,
      "list_price_cents": 9490,
      "lowest_90d_cents": 5809,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:34:18+00:00",
+     "checked_at": "2026-12-01T17:28:03+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -23831,6 +24315,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 5809
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 6308
       }
      ]
     },
@@ -23932,11 +24420,11 @@
     {
      "store": "amazon",
      "asin": "8535933395",
-     "price_cents": 3989,
+     "price_cents": 4236,
      "list_price_cents": 7990,
      "lowest_90d_cents": 3989,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:34:39+00:00",
+     "checked_at": "2026-12-01T17:28:24+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -23957,6 +24445,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3989
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 4236
       }
      ]
     },
@@ -24058,11 +24550,11 @@
     {
      "store": "amazon",
      "asin": "8501925888",
-     "price_cents": 2933,
+     "price_cents": 3737,
      "list_price_cents": 5990,
      "lowest_90d_cents": 2933,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:35:18+00:00",
+     "checked_at": "2026-12-01T17:28:44+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -24083,6 +24575,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 2933
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 3737
       }
      ]
     },
@@ -24184,11 +24680,11 @@
     {
      "store": "amazon",
      "asin": "855101305X",
-     "price_cents": 5560,
+     "price_cents": 7115,
      "list_price_cents": 9990,
      "lowest_90d_cents": 5560,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:35:39+00:00",
+     "checked_at": "2026-12-01T17:29:05+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -24209,6 +24705,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 5560
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 7115
       }
      ]
     },
@@ -24310,11 +24810,11 @@
     {
      "store": "amazon",
      "asin": "8542227808",
-     "price_cents": 6599,
+     "price_cents": 7305,
      "list_price_cents": 10990,
      "lowest_90d_cents": 6599,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:35:59+00:00",
+     "checked_at": "2026-12-01T17:29:44+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -24335,6 +24835,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 6599
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 7305
       }
      ]
     },
@@ -24424,11 +24928,11 @@
     {
      "store": "amazon",
      "asin": "8568014321",
-     "price_cents": 2775,
+     "price_cents": 3256,
      "list_price_cents": 5190,
      "lowest_90d_cents": 2775,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:36:20+00:00",
+     "checked_at": "2026-12-01T17:30:05+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -24449,6 +24953,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 2775
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 3256
       }
      ]
     },
@@ -24554,7 +25062,7 @@
      "list_price_cents": 4990,
      "lowest_90d_cents": 1890,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:36:59+00:00",
+     "checked_at": "2026-12-01T17:30:25+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -24574,6 +25082,10 @@
       },
       {
        "date": "2026-11-11",
+       "price_cents": 1890
+      },
+      {
+       "date": "2026-12-01",
        "price_cents": 1890
       }
      ]
@@ -24676,11 +25188,11 @@
     {
      "store": "amazon",
      "asin": "8546501459",
-     "price_cents": 2270,
+     "price_cents": 2200,
      "list_price_cents": 5990,
-     "lowest_90d_cents": 2270,
+     "lowest_90d_cents": 2200,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:37:20+00:00",
+     "checked_at": "2026-12-01T17:30:45+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -24701,6 +25213,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 2270
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 2200
       }
      ]
     },
@@ -24802,11 +25318,11 @@
     {
      "store": "amazon",
      "asin": "8535933581",
-     "price_cents": 2999,
+     "price_cents": 3980,
      "list_price_cents": 5990,
      "lowest_90d_cents": 2270,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:37:40+00:00",
+     "checked_at": "2026-12-01T17:31:26+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -24827,6 +25343,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 2999
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 3980
       }
      ]
     },
@@ -24932,7 +25452,7 @@
      "list_price_cents": 5990,
      "lowest_90d_cents": 2270,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:38:01+00:00",
+     "checked_at": "2026-12-01T17:31:46+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -24952,6 +25472,10 @@
       },
       {
        "date": "2026-11-11",
+       "price_cents": 2270
+      },
+      {
+       "date": "2026-12-01",
        "price_cents": 2270
       }
      ]
@@ -25058,7 +25582,7 @@
      "list_price_cents": 6490,
      "lowest_90d_cents": 2460,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:38:41+00:00",
+     "checked_at": "2026-12-01T17:32:07+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -25078,6 +25602,10 @@
       },
       {
        "date": "2026-11-11",
+       "price_cents": 2460
+      },
+      {
+       "date": "2026-12-01",
        "price_cents": 2460
       }
      ]
@@ -25176,11 +25704,11 @@
     {
      "store": "amazon",
      "asin": "6555658398",
-     "price_cents": 3324,
+     "price_cents": 4086,
      "list_price_cents": 7990,
      "lowest_90d_cents": 3324,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:39:01+00:00",
+     "checked_at": "2026-12-01T17:32:27+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -25201,6 +25729,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3324
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 4086
       }
      ]
     },
@@ -25302,11 +25834,11 @@
     {
      "store": "amazon",
      "asin": "8544000002",
-     "price_cents": 8546,
-     "list_price_cents": 18990,
+     "price_cents": 17219,
+     "list_price_cents": 17219,
      "lowest_90d_cents": 8546,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:39:22+00:00",
+     "checked_at": "2026-12-01T17:33:08+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -25327,6 +25859,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 8546
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 17219
       }
      ]
     },
@@ -25432,11 +25968,11 @@
     {
      "store": "amazon",
      "asin": "6559243826",
-     "price_cents": 3375,
+     "price_cents": 3565,
      "list_price_cents": 6990,
      "lowest_90d_cents": 3375,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:39:43+00:00",
+     "checked_at": "2026-12-01T17:33:28+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -25457,6 +25993,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3375
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 3565
       }
      ]
     },
@@ -25562,11 +26102,11 @@
     {
      "store": "amazon",
      "asin": "8503009498",
-     "price_cents": 3495,
+     "price_cents": 3923,
      "list_price_cents": 6990,
      "lowest_90d_cents": 3495,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:40:22+00:00",
+     "checked_at": "2026-12-01T17:33:49+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -25587,6 +26127,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3495
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 3923
       }
      ]
     },
@@ -25660,11 +26204,11 @@
     {
      "store": "amazon",
      "asin": "8551014153",
-     "price_cents": 3589,
+     "price_cents": 4729,
      "list_price_cents": 6990,
      "lowest_90d_cents": 3589,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:40:43+00:00",
+     "checked_at": "2026-12-01T17:34:10+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -25685,6 +26229,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3589
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 4729
       }
      ]
     },
@@ -25794,7 +26342,7 @@
      "list_price_cents": 11990,
      "lowest_90d_cents": 6305,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:41:03+00:00",
+     "checked_at": "2026-12-01T17:34:50+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -25814,6 +26362,10 @@
       },
       {
        "date": "2026-11-11",
+       "price_cents": 8540
+      },
+      {
+       "date": "2026-12-01",
        "price_cents": 8540
       }
      ]
@@ -25920,11 +26472,11 @@
     {
      "store": "amazon",
      "asin": "6559704157",
-     "price_cents": 5347,
+     "price_cents": 6640,
      "list_price_cents": 9990,
      "lowest_90d_cents": 5347,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:41:24+00:00",
+     "checked_at": "2026-12-01T17:35:11+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -25945,6 +26497,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 5347
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 6640
       }
      ]
     },
@@ -26042,11 +26598,11 @@
     {
      "store": "amazon",
      "asin": "655560462X",
-     "price_cents": 3809,
+     "price_cents": 4645,
      "list_price_cents": 6990,
      "lowest_90d_cents": 3809,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:42:06+00:00",
+     "checked_at": "2026-12-01T17:35:31+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -26067,6 +26623,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3809
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 4645
       }
      ]
     },
@@ -26172,11 +26732,11 @@
     {
      "store": "amazon",
      "asin": "6585348249",
-     "price_cents": 3830,
+     "price_cents": 4980,
      "list_price_cents": 6990,
      "lowest_90d_cents": 3830,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:42:26+00:00",
+     "checked_at": "2026-12-01T17:35:51+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -26197,6 +26757,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3830
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 4980
       }
      ]
     },
@@ -26302,11 +26866,11 @@
     {
      "store": "amazon",
      "asin": "6583127016",
-     "price_cents": 4436,
+     "price_cents": 4957,
      "list_price_cents": 7990,
      "lowest_90d_cents": 4436,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:42:47+00:00",
+     "checked_at": "2026-12-01T17:36:31+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -26327,6 +26891,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 4436
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 4957
       }
      ]
     },
@@ -26431,11 +26999,11 @@
     {
      "store": "amazon",
      "asin": "8551015893",
-     "price_cents": 3888,
+     "price_cents": 4729,
      "list_price_cents": 6990,
      "lowest_90d_cents": 3888,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:43:08+00:00",
+     "checked_at": "2026-12-01T17:36:52+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -26456,6 +27024,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3888
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 4729
       }
      ]
     }
@@ -26471,11 +27043,11 @@
     {
      "store": "amazon",
      "asin": "6559706079",
-     "price_cents": 5567,
+     "price_cents": 6640,
      "list_price_cents": 9990,
      "lowest_90d_cents": 5567,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:43:47+00:00",
+     "checked_at": "2026-12-01T17:37:12+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -26496,6 +27068,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 5567
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 6640
       }
      ]
     }
@@ -26512,11 +27088,11 @@
     {
      "store": "amazon",
      "asin": "6555602309",
-     "price_cents": 4508,
+     "price_cents": 5690,
      "list_price_cents": 7990,
      "lowest_90d_cents": 4508,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:44:07+00:00",
+     "checked_at": "2026-12-01T17:37:33+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -26537,6 +27113,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 4508
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 5690
       }
      ]
     },
@@ -26601,11 +27181,11 @@
     {
      "store": "amazon",
      "asin": "858439513X",
-     "price_cents": 2259,
+     "price_cents": 2650,
      "list_price_cents": 3990,
      "lowest_90d_cents": 2259,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:44:28+00:00",
+     "checked_at": "2026-12-01T17:38:12+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -26626,6 +27206,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 2259
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 2650
       }
      ]
     }
@@ -26642,11 +27226,11 @@
     {
      "store": "amazon",
      "asin": "6555604344",
-     "price_cents": 4592,
+     "price_cents": 5690,
      "list_price_cents": 7990,
      "lowest_90d_cents": 4592,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:44:48+00:00",
+     "checked_at": "2026-12-01T17:38:33+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -26667,6 +27251,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 4592
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 5690
       }
      ]
     },
@@ -26751,11 +27339,11 @@
     {
      "store": "amazon",
      "asin": "6583127024",
-     "price_cents": 4604,
+     "price_cents": 5310,
      "list_price_cents": 7990,
      "lowest_90d_cents": 4604,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:45:28+00:00",
+     "checked_at": "2026-12-01T17:38:54+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -26776,6 +27364,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 4604
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 5310
       }
      ]
     }
@@ -26791,11 +27383,11 @@
     {
      "store": "amazon",
      "asin": "8535940138",
-     "price_cents": 4395,
+     "price_cents": 5265,
      "list_price_cents": 7490,
      "lowest_90d_cents": 4395,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:45:49+00:00",
+     "checked_at": "2026-12-01T17:39:14+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -26816,6 +27408,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 4395
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 5265
       }
      ]
     }
@@ -26831,11 +27427,11 @@
     {
      "store": "amazon",
      "asin": "6560001776",
-     "price_cents": 5643,
+     "price_cents": 6368,
      "list_price_cents": 8490,
      "lowest_90d_cents": 4999,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:46:09+00:00",
+     "checked_at": "2026-12-01T17:39:54+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -26856,6 +27452,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 5643
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 6368
       }
      ]
     }
@@ -26871,11 +27471,11 @@
     {
      "store": "amazon",
      "asin": "655226187X",
-     "price_cents": 3531,
+     "price_cents": 4286,
      "list_price_cents": 5990,
      "lowest_90d_cents": 3531,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:46:30+00:00",
+     "checked_at": "2026-12-01T17:40:14+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -26896,6 +27496,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3531
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 4286
       }
      ]
     }
@@ -26912,11 +27516,11 @@
     {
      "store": "amazon",
      "asin": "8573263350",
-     "price_cents": 3510,
+     "price_cents": 3923,
      "list_price_cents": 5900,
      "lowest_90d_cents": 3510,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:47:10+00:00",
+     "checked_at": "2026-12-01T17:40:35+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -26937,6 +27541,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3510
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 3923
       }
      ]
     },
@@ -27025,11 +27633,11 @@
     {
      "store": "amazon",
      "asin": "6556020885",
-     "price_cents": 2499,
+     "price_cents": 2793,
      "list_price_cents": 4200,
      "lowest_90d_cents": 2499,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:47:31+00:00",
+     "checked_at": "2026-12-01T17:40:55+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -27050,6 +27658,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 2499
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 2793
       }
      ]
     }
@@ -27065,11 +27677,11 @@
     {
      "store": "amazon",
      "asin": "8542243161",
-     "price_cents": 3653,
+     "price_cents": 3980,
      "list_price_cents": 5990,
      "lowest_90d_cents": 3653,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:47:51+00:00",
+     "checked_at": "2026-12-01T17:41:35+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -27090,6 +27702,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3653
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 3980
       }
      ]
     }
@@ -27105,11 +27721,11 @@
     {
      "store": "amazon",
      "asin": "6555327073",
-     "price_cents": 4095,
+     "price_cents": 4450,
      "list_price_cents": 6990,
      "lowest_90d_cents": 4095,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:48:11+00:00",
+     "checked_at": "2026-12-01T17:41:56+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -27130,6 +27746,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 4095
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 4450
       }
      ]
     }
@@ -27146,11 +27766,11 @@
     {
      "store": "amazon",
      "asin": "8543107202",
-     "price_cents": 3386,
+     "price_cents": 3535,
      "list_price_cents": 5490,
      "lowest_90d_cents": 3386,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:48:51+00:00",
+     "checked_at": "2026-12-01T17:42:17+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -27171,6 +27791,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3386
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 3535
       }
      ]
     },
@@ -27251,11 +27875,11 @@
     {
      "store": "amazon",
      "asin": "8535947906",
-     "price_cents": 3818,
+     "price_cents": 4550,
      "list_price_cents": 6490,
      "lowest_90d_cents": 3818,
      "history_since": "2026-11-04",
-     "checked_at": "2026-11-11T15:49:12+00:00",
+     "checked_at": "2026-12-01T17:42:37+00:00",
      "price_points": [
       {
        "date": "2026-11-04",
@@ -27276,6 +27900,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3818
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 4550
       }
      ]
     }
@@ -27292,11 +27920,11 @@
     {
      "store": "amazon",
      "asin": "6555000376",
-     "price_cents": 6053,
+     "price_cents": 7774,
      "list_price_cents": 16900,
      "lowest_90d_cents": 6053,
      "history_since": "2026-11-07",
-     "checked_at": "2026-11-11T15:49:52+00:00",
+     "checked_at": "2026-12-01T17:43:16+00:00",
      "price_points": [
       {
        "date": "2026-11-07",
@@ -27305,6 +27933,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 6053
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 7774
       }
      ]
     },
@@ -27394,11 +28026,11 @@
     {
      "store": "amazon",
      "asin": "6555323957",
-     "price_cents": 29883,
+     "price_cents": 41030,
      "list_price_cents": 59990,
      "lowest_90d_cents": 29883,
      "history_since": "2026-11-07",
-     "checked_at": "2026-11-11T15:51:12+00:00",
+     "checked_at": "2026-12-01T17:43:36+00:00",
      "price_points": [
       {
        "date": "2026-11-07",
@@ -27407,6 +28039,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 29883
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 41030
       }
      ]
     },
@@ -27496,11 +28132,11 @@
     {
      "store": "amazon",
      "asin": "6555357266",
-     "price_cents": 3705,
+     "price_cents": 4778,
      "list_price_cents": 7190,
      "lowest_90d_cents": 3705,
      "history_since": "2026-11-07",
-     "checked_at": "2026-11-11T15:53:53+00:00",
+     "checked_at": "2026-12-01T17:43:57+00:00",
      "price_points": [
       {
        "date": "2026-11-07",
@@ -27509,6 +28145,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3705
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 4778
       }
      ]
     },
@@ -27598,11 +28238,11 @@
     {
      "store": "amazon",
      "asin": "6555651059",
-     "price_cents": 25410,
+     "price_cents": 33240,
      "list_price_cents": 49990,
      "lowest_90d_cents": 25410,
      "history_since": "2026-11-07",
-     "checked_at": "2026-11-11T15:52:12+00:00",
+     "checked_at": "2026-12-01T17:44:17+00:00",
      "price_points": [
       {
        "date": "2026-11-07",
@@ -27611,6 +28251,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 25410
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 33240
       }
      ]
     },
@@ -27700,11 +28344,11 @@
     {
      "store": "amazon",
      "asin": "6555656123",
-     "price_cents": 4680,
+     "price_cents": 6640,
      "list_price_cents": 9990,
      "lowest_90d_cents": 4680,
      "history_since": "2026-11-07",
-     "checked_at": "2026-11-11T15:50:51+00:00",
+     "checked_at": "2026-12-01T17:44:57+00:00",
      "price_points": [
       {
        "date": "2026-11-07",
@@ -27713,6 +28357,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 4680
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 6640
       }
      ]
     },
@@ -27802,11 +28450,11 @@
     {
      "store": "amazon",
      "asin": "6558302039",
-     "price_cents": 18688,
+     "price_cents": 27067,
      "list_price_cents": 34990,
      "lowest_90d_cents": 18688,
      "history_since": "2026-11-07",
-     "checked_at": "2026-11-11T15:55:51+00:00",
+     "checked_at": "2026-12-01T17:45:18+00:00",
      "price_points": [
       {
        "date": "2026-11-07",
@@ -27815,6 +28463,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 18688
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 27067
       }
      ]
     },
@@ -27904,11 +28556,11 @@
     {
      "store": "amazon",
      "asin": "655921057X",
-     "price_cents": 4130,
+     "price_cents": 5665,
      "list_price_cents": 7990,
      "lowest_90d_cents": 4130,
      "history_since": "2026-11-07",
-     "checked_at": "2026-11-11T15:54:14+00:00",
+     "checked_at": "2026-12-01T17:45:38+00:00",
      "price_points": [
       {
        "date": "2026-11-07",
@@ -27917,6 +28569,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 4130
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 5665
       }
      ]
     },
@@ -28006,11 +28662,11 @@
     {
      "store": "amazon",
      "asin": "6559816540",
-     "price_cents": 12323,
+     "price_cents": 16615,
      "list_price_cents": 24990,
      "lowest_90d_cents": 12323,
      "history_since": "2026-11-07",
-     "checked_at": "2026-11-11T15:51:32+00:00",
+     "checked_at": "2026-12-01T17:45:59+00:00",
      "price_points": [
       {
        "date": "2026-11-07",
@@ -28019,6 +28675,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 12323
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 16615
       }
      ]
     },
@@ -28100,11 +28760,11 @@
     {
      "store": "amazon",
      "asin": "6580921609",
-     "price_cents": 3700,
+     "price_cents": 3263,
      "list_price_cents": 8990,
-     "lowest_90d_cents": 3700,
+     "lowest_90d_cents": 3263,
      "history_since": "2026-11-07",
-     "checked_at": "2026-11-11T15:50:31+00:00",
+     "checked_at": "2026-12-01T17:46:39+00:00",
      "price_points": [
       {
        "date": "2026-11-07",
@@ -28113,6 +28773,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3700
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 3263
       }
      ]
     },
@@ -28202,11 +28866,11 @@
     {
      "store": "amazon",
      "asin": "6584956393",
-     "price_cents": 2772,
+     "price_cents": 2445,
      "list_price_cents": 8990,
-     "lowest_90d_cents": 2772,
+     "lowest_90d_cents": 2445,
      "history_since": "2026-11-07",
-     "checked_at": "2026-11-11T15:49:32+00:00",
+     "checked_at": "2026-12-01T17:46:59+00:00",
      "price_points": [
       {
        "date": "2026-11-07",
@@ -28215,6 +28879,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 2772
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 2445
       }
      ]
     },
@@ -28304,11 +28972,11 @@
     {
      "store": "amazon",
      "asin": "6585348788",
-     "price_cents": 3767,
+     "price_cents": 5310,
      "list_price_cents": 6990,
      "lowest_90d_cents": 3767,
      "history_since": "2026-11-07",
-     "checked_at": "2026-11-11T15:55:30+00:00",
+     "checked_at": "2026-12-01T17:47:20+00:00",
      "price_points": [
       {
        "date": "2026-11-07",
@@ -28317,6 +28985,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3767
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 5310
       }
      ]
     },
@@ -28406,11 +29078,11 @@
     {
      "store": "amazon",
      "asin": "6585348818",
-     "price_cents": 8001,
+     "price_cents": 12119,
      "list_price_cents": 14990,
      "lowest_90d_cents": 8001,
      "history_since": "2026-11-07",
-     "checked_at": "2026-11-11T15:54:55+00:00",
+     "checked_at": "2026-12-01T17:47:40+00:00",
      "price_points": [
       {
        "date": "2026-11-07",
@@ -28419,6 +29091,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 8001
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 12119
       }
      ]
     },
@@ -28508,11 +29184,11 @@
     {
      "store": "amazon",
      "asin": "8501118834",
-     "price_cents": 3284,
+     "price_cents": 4413,
      "list_price_cents": 6490,
      "lowest_90d_cents": 3284,
      "history_since": "2026-11-07",
-     "checked_at": "2026-11-11T15:53:13+00:00",
+     "checked_at": "2026-12-01T17:48:23+00:00",
      "price_points": [
       {
        "date": "2026-11-07",
@@ -28521,6 +29197,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 3284
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 4413
       }
      ]
     },
@@ -28610,11 +29290,11 @@
     {
      "store": "amazon",
      "asin": "8501304468",
-     "price_cents": 12503,
+     "price_cents": 15993,
      "list_price_cents": 24990,
      "lowest_90d_cents": 12503,
      "history_since": "2026-11-07",
-     "checked_at": "2026-11-11T15:52:32+00:00",
+     "checked_at": "2026-12-01T17:48:44+00:00",
      "price_points": [
       {
        "date": "2026-11-07",
@@ -28623,6 +29303,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 12503
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 15993
       }
      ]
     },
@@ -28708,11 +29392,11 @@
     {
      "store": "amazon",
      "asin": "853780827X",
-     "price_cents": 6573,
+     "price_cents": 8635,
      "list_price_cents": 12990,
      "lowest_90d_cents": 6573,
      "history_since": "2026-11-07",
-     "checked_at": "2026-11-11T15:52:53+00:00",
+     "checked_at": "2026-12-01T17:49:04+00:00",
      "price_points": [
       {
        "date": "2026-11-07",
@@ -28721,6 +29405,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 6573
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 8635
       }
      ]
     },
@@ -28802,11 +29490,11 @@
     {
      "store": "amazon",
      "asin": "8544001513",
-     "price_cents": 9364,
+     "price_cents": 12755,
      "list_price_cents": 17990,
      "lowest_90d_cents": 9364,
      "history_since": "2026-11-07",
-     "checked_at": "2026-11-11T15:54:35+00:00",
+     "checked_at": "2026-12-01T17:49:25+00:00",
      "price_points": [
       {
        "date": "2026-11-07",
@@ -28815,6 +29503,10 @@
       {
        "date": "2026-11-11",
        "price_cents": 9364
+      },
+      {
+       "date": "2026-12-01",
+       "price_cents": 12755
       }
      ]
     },
