@@ -5575,7 +5575,7 @@
      "lowest_90d_cents": 5800,
      "history_since": "2026-10-20",
      "checked_at": "2026-11-23T16:01:07+00:00",
-     "median_90d_cents": 6945,
+     "median_90d_cents": 6853,
      "price_points": [
       {
        "date": "2026-10-20",
@@ -7279,7 +7279,7 @@
      "lowest_90d_cents": 4150,
      "history_since": "2026-10-20",
      "checked_at": "2026-11-23T16:31:08+00:00",
-     "median_90d_cents": 5103,
+     "median_90d_cents": 5028,
      "price_points": [
       {
        "date": "2026-10-20",
@@ -13397,7 +13397,7 @@
      "lowest_90d_cents": 5000,
      "history_since": "2026-10-20",
      "checked_at": "2026-11-23T16:31:08+00:00",
-     "median_90d_cents": 6465,
+     "median_90d_cents": 6500,
      "price_points": [
       {
        "date": "2026-10-20",
@@ -17223,7 +17223,7 @@
      "lowest_90d_cents": 3516,
      "history_since": "2026-10-20",
      "checked_at": "2026-11-23T16:31:08+00:00",
-     "median_90d_cents": 3971,
+     "median_90d_cents": 3916,
      "price_points": [
       {
        "date": "2026-10-20",
@@ -22111,7 +22111,7 @@
      "lowest_90d_cents": 3520,
      "history_since": "2026-11-05",
      "checked_at": "2026-11-23T17:01:09+00:00",
-     "median_90d_cents": 3900,
+     "median_90d_cents": 3666,
      "price_points": [
       {
        "date": "2026-11-05",
@@ -22993,7 +22993,7 @@
      "lowest_90d_cents": 4658,
      "history_since": "2026-11-05",
      "checked_at": "2026-11-23T16:31:08+00:00",
-     "median_90d_cents": 4929,
+     "median_90d_cents": 4658,
      "price_points": [
       {
        "date": "2026-11-05",
@@ -26079,7 +26079,7 @@
      "lowest_90d_cents": 3809,
      "history_since": "2026-11-05",
      "checked_at": "2026-11-23T17:01:09+00:00",
-     "median_90d_cents": 3875,
+     "median_90d_cents": 4000,
      "price_points": [
       {
        "date": "2026-11-05",
@@ -28827,7 +28827,7 @@
      "lowest_90d_cents": 9364,
      "history_since": "2026-11-15",
      "checked_at": "2026-11-23T17:01:09+00:00",
-     "median_90d_cents": 9453,
+     "median_90d_cents": 9458,
      "price_points": [
       {
        "date": "2026-11-15",
